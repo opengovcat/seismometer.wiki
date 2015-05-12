@@ -18,7 +18,7 @@ We will be able to find out
 what this entities do
 who those people are
 how much they cost
-And write stories of public interest about the whole thing. 
+and write stories of public interest about the whole thing. 
 
 CC is coordinating the project so far with PG which means giving out work to wonderful collaborators, communicating with everybody around and writing this.  
 
